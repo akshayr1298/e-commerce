@@ -1,0 +1,6 @@
+export enum RoleKey {
+  SUPERADMIN = "SUPERADMIN",
+  ADMIN = "ADMIN",
+  CUSTOMER = "CUSTOMER",
+  VENDOR = "VENDOR",
+}
